@@ -58,6 +58,9 @@ Não há servidor nem banco de dados: tudo roda no navegador.
 | `js/cartao.js` | Desenha o cartão no canvas, copia e baixa |
 | `js/app.js` | Rotas por hash, roda, favorito e tema |
 | `js/tema.js` | Aplica o tema antes de pintar a tela, para não piscar |
+| `js/ceu.js` | Estrelas do tema noturno num canvas; busca o `js/premium.js` depois que a página carregou |
+| `js/premium.js` | As duas ilhas em React do Céu noturno, compiladas num arquivo só (licenças em `js/licencas/`) |
+| `js/assinatura.js` | Assinatura RTJ viva do rodapé, em WebGL; sem WebGL ou com menos movimento, fica a imagem parada |
 | `sw.js` | Service worker: guarda os arquivos e serve sem internet |
 | `fonts/` | Alfa Slab One e Literata, hospedadas aqui, com as licenças OFL |
 
