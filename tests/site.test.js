@@ -193,6 +193,7 @@ async function fluxos(navegador, base, tela, comFotos) {
   await p.reload();
   await p.waitForSelector('[data-acao="favorito"]');
   ok(`${tag} favorito lembrado`, (await p.locator('#menu').innerText()).includes('Meu signo: Leão'));
+  ok(`${tag} menu marca o meu signo como página atual`, (await p.locator('#menu a[aria-current="page"]').allInnerTexts()).join() === 'Meu signo: Leão');
   await p.goto(base + '#/');
   await p.waitForSelector('[data-mensagem="leao"]');
   ok(`${tag} início mostra o favorito`, (await p.locator('.dia-titulo').innerText()) === 'Seu dia, Leão');

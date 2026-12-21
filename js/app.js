@@ -507,7 +507,7 @@
     else if (r === 'compatibilidade' && partes.length <= 3) paginaCompatibilidade(partes[1], partes[2]);
     else if (r === 'como-funciona' && partes.length === 1) paginaComo();
     else paginaNaoEncontrada();
-    montarMenu(partes[0] === 'signo' ? '' : partes[0] || '');
+    montarMenu(rotaAtual);
     if (!primeira) {
       window.scrollTo(0, 0);
       main.focus({ preventScroll: true });
