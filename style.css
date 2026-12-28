@@ -332,6 +332,8 @@ select {
 .rodape-texto { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 48px; padding: 22px var(--margem) 24px; }
 .rodape p { margin: 0; font-size: .98rem; }
 .rodape a { display: inline-block; line-height: 44px; font-weight: 700; }
+/* O e-mail é uma palavra só: quando não cabe, quebra depois do @ (o <wbr> do index.html) e, em último caso, em qualquer ponto. */
+.rodape .contato a { overflow-wrap: anywhere; }
 .rodape a:hover { color: inherit; text-decoration-thickness: 4px; }
 .aviso { flex: 1 1 340px; max-width: 64ch; }
 .assinatura { flex: 0 1 auto; }
